@@ -1,0 +1,5 @@
+CREATE TABLE IF NOT EXISTS favorite_beers (
+  beer_id INT NOT NULL,
+  favorited_at DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
+  PRIMARY KEY (beer_id)
+);
